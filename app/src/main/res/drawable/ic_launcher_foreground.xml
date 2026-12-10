@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Film Reel & Star Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30h40c2.2,0 4,1.8 4,4v40c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4V34c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M38,36h8v8h-8zM62,36h8v8h-8zM38,64h8v8h-8zM62,64h8v8h-8z" />
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M54,42l3.7,7.5 8.3,1.2 -6,5.8 1.4,8.3 -7.4,-3.9 -7.4,3.9 1.4,-8.3 -6,-5.8 8.3,-1.2z" />
+</vector>
